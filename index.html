@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFITOD PREMIUM VIDEO PATCHER</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="aurora a1"></div>
+    <div class="aurora a2"></div>
+    <div class="aurora a3"></div>
+    <header>
+        <div class="logo">
+            <div class="logoBox">⚡</div>
+            <div><h2>ALFITOD</h2><p>Premium Browser Patcher</p></div>
+        </div>
+        <nav>
+            <a href="#">Home</a><a href="#feature">Features</a><a href="#tutorial">Tutorial</a><a href="https://tiktok.com/@Alfitod_" target="_blank">TikTok</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="heroLeft">
+            <div class="badge">🚀 Browser Based MP4 Patcher</div>
+            <h1>Patch Video <span>Like A Pro</span></h1>
+            <p>Patch MP4 secara langsung di browser. Tidak upload ke server. 100% Offline.</p>
+            <div class="heroButton">
+                <button id="chooseBtn">Choose Video</button>
+                <button id="patchBtn" disabled>Patch Video</button>
+            </div>
+        </div>
+        <div class="heroRight">
+            <label id="uploadBox" class="uploadBox">
+                <input type="file" id="fileInput" accept="video/mp4" hidden>
+                <div class="uploadIcon">📁</div>
+                <h2>Drop MP4 Here</h2>
+                <p>atau klik untuk memilih video</p>
+            </label>
+        </div>
+    </section>
+    <section class="dashboard">
+        <div class="card"><h3>Status</h3><p id="statusText">Ready</p></div>
+        <div class="card"><h3>Progress</h3><div class="progress"><div id="progressFill"></div></div><p id="progressText">0%</p></div>
+        <div class="card"><h3>Selected File</h3><p id="fileName">-</p></div>
+    </section>
+    <section class="previewSection">
+        <div class="previewCard">
+            <h2>🎬 Video Preview</h2>
+            <video id="videoPreview" controls playsinline style="display:none;"></video>
+            <div id="emptyPreview" class="emptyPreview"><div class="previewIcon">🎥</div><p>Belum ada video dipilih</p></div>
+        </div>
+        <div class="infoCard">
+            <h2>📦 Video Information</h2>
+            <div class="infoList">
+                <div class="infoItem"><span>📄 File</span><b id="fileInfoName">-</b></div>
+                <div class="infoItem"><span>📏 Size</span><b id="fileSize">-</b></div>
+                <div class="infoItem"><span>⏱ Duration</span><b id="fileDuration">-</b></div>
+                <div class="infoItem"><span>📺 Resolution</span><b id="fileResolution">-</b></div>
+            </div>
+        </div>
+    </section>
+    <div id="toast" class="toast">Ready</div>
+    <div id="loader" class="loader"><div class="loader-circle"></div><h2>Loading...</h2></div>
+    <script src="patch.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
